@@ -8,8 +8,8 @@ Estudio lid-driven cavity, Re hasta 3000, FEniCSx. Informe completo:
 
 | Archivo | Contenido | Pie de figura para defensa |
 |---|---|---|
-| `Cavidad_1.mp4` | Trazadores sobre campo estacionario | *Cavidad cuadrada, Re = 3000: partículas trazadas sobre el campo estacionario de velocidad \|u\| (normalizado, barra viridis 0–1) para las tres reologías — Newtoniano, Carreau, Cross — a tiempos de trazado crecientes (0,36–5,96).* |
-| `Cavidad_2.mp4` | Evolución transitoria del campo | *Cavidad cuadrada, Re = 3000: desarrollo transitorio de \|u\| (paleta jet) para Newtoniano, Carreau y Cross, instantes t = 2,5–37,5. Escala cualitativa; los valores cuantitativos se leen de los CSV de `reologia/`.* |
+| `Cavidad_1.mp4` | Trazadores sobre campo estacionario | *Cavidad cuadrada, Re = 3000: partículas trazadas sobre el campo estacionario de velocidad \|u\| (normalizado, barra viridis 0–1) para las tres reologías — Newtoniano, Carreau, Cross — a tiempos de trazado de 0,16 a 5,76 (verificado fotograma a fotograma, auditoría 28-11).* |
+| `Cavidad_2.mp4` | Evolución transitoria del campo | *Cavidad cuadrada, Re = 3000: desarrollo transitorio de \|u\| (paleta jet, escala relativa) para Newtoniano, Carreau y Cross, instantes t = 1,5–39,0. Incluye la formación de la estructura en herradura del caso Cross hacia t ≈ 21,5–24, parte del desarrollo transitorio del vórtice. Los valores cuantitativos del estado estacionario están en `reologia/comparacion.csv`.* |
 
 Nota de forma: la barra de color de `Cavidad_2.mp4` no lleva cifras; se declara
 explícitamente figura cualitativa (los datos duros están en
