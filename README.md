@@ -1,6 +1,6 @@
 # Proyecto MSC017 — Mecánica de Fluidos Computacional (2S2026)
 
-**Autores:** Elvis Berríos Castro y [nombre — completar]
+**Autores:** Elvis Berríos y Carlos Castro
 **Curso:** MSC017-1, Magíster en Simulación Computacional, PUCV
 **Profesor:** Felipe Galarce
 **Fecha:** noviembre 2026 · versión del informe: Rev. B
@@ -13,8 +13,8 @@ FEniCSx/MAD) y metodología de verificación.
 
 | Carpeta | Qué contiene |
 |---|---|
-| `von_karman/` | Estudio titular del equipo: estela de von Kármán detrás de cilindro 2D (benchmark DFG 2D-2). Notebooks ejecutados con salidas, scripts de posproceso, figuras vectoriales, JSON resumen y `CHECKSUMS_SHA256.txt` (666/667 verificadas, 27-11-2026). |
-| `cavidad/` | Cavidad cuadrada (lid-driven cavity, Re hasta 3000). *(código a la espera del responsable del estudio)* |
+| `von_karman/` | Estela de von Kármán detrás de cilindro 2D (benchmark DFG 2D-2) — estudio a cargo de Elvis Berríos. Notebooks ejecutados con salidas, scripts de posproceso, figuras vectoriales, JSON resumen y `CHECKSUMS_SHA256.txt` (666/667 verificadas, 27-11-2026). |
+| `cavidad/` | Cavidad cuadrada (lid-driven cavity, Re hasta 3000) — estudio a cargo de Carlos Castro. |
 | `chimenea/` | Parte 2: reproducción del chimenea-solar/PCM (Rivera et al. 2026) con FEM, insumos y notebook. |
 | `informe/` | Informe final (DOCX/PDF) una vez cerrada la revisión. |
 | `referencias/` | Enlaces y citación de los artículos base. |
