@@ -15,7 +15,7 @@ FEniCSx/MAD) y metodología de verificación.
 |---|---|
 | `von_karman/` | Estela de von Kármán detrás de cilindro 2D (benchmark DFG 2D-2) — estudio a cargo de Elvis Berríos. Notebooks ejecutados con salidas, scripts de posproceso, figuras vectoriales, JSON resumen y `CHECKSUMS_SHA256.txt` (666/667 verificadas, 27-11-2026). |
 | `cavidad/` | Cavidad cuadrada (lid-driven cavity, Re hasta 3000) — estudio a cargo de Carlos Castro. |
-| `chimenea/` | Parte 2: reproducción de la chimenea solar (Rivera et al. 2026) con FEM. Elvis Berríos: placa de **aluminio** (sin cambio de fase) en dos variantes de borde — temperatura constante en la entrada y temperatura de entrada según el paper. Carlos Castro: placa con **PCM RT42** y temperatura de entrada según el paper. |
+| `chimenea/` | Parte 2: reproducción de la chimenea solar (Rivera et al. 2026) con FEM. Elvis Berríos: placa de **aluminio** (sin cambio de fase), dos variantes de borde (`aluminio/`). Carlos Castro: placa con **PCM RT42**, T de entrada según el paper (`pcm/`, corrida 30 min con resultados). |
 | `informe/` | Informe final (DOCX/PDF) una vez cerrada la revisión. |
 | `referencias/` | Enlaces y citación de los artículos base. |
 
