@@ -1,0 +1,17 @@
+.vk-view{color:#192d43;background:#fff;border:1px solid #d8e5ed;border-radius:12px;padding:16px 18px;margin:12px 0;font-family:system-ui,sans-serif}
+.vk-title{font-weight:680;font-size:1.2rem}
+.vk-sub{color:#53687a;font-size:.85rem;margin-top:4px}
+.vk-tools,.vk-legend{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+.vk-select{display:flex;gap:6px;align-items:center;font-size:.86rem;font-weight:550}
+.vk-select select{color:#192d43;background:#f5f9fc;border:1px solid #adc2d0;border-radius:6px;padding:5px 8px;font:inherit}
+.vk-view canvas{display:block;width:100%;max-width:100%}
+.vk-legend span{border-left:3px solid #adbdc7;padding-left:6px;font-size:.8rem}
+.vk-legend .vk-band{border-left-color:#76b697}
+.vk-foot{font-size:.8rem;color:#4d6576;min-height:1.4em;margin-top:6px}
+.vk-map-title{font-weight:620;font-size:.90rem}
+.vk-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 12px;margin-top:10px}
+.vk-map{min-width:0}
+.vk-map canvas{margin-top:-3px}
+.vk-color-key{max-width:360px}
+.vk-color-strip{height:8px;border-radius:3px}
+.vk-color-ticks{display:flex;justify-content:space-between;font-size:.74rem}

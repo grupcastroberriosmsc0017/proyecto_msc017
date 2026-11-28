@@ -1,0 +1,7 @@
+# Instalar en el entorno cfd existente. DOLFINx y PETSc se gestionan con ese entorno.
+ipykernel>=6
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+vtk>=9.2
+reportlab>=4.0

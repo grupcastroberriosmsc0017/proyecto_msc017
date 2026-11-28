@@ -1,0 +1,22 @@
+{
+  "modo": "smoke",
+  "caso": "D9-ANIM",
+  "revision": "B-20261119",
+  "ramp": true,
+  "ramp_T_up": 8.0,
+  "ramp_T_dn": 8.0,
+  "h_cil": 0.012,
+  "h_max": 0.04,
+  "dt": 0.002,
+  "T1": 28.0,
+  "T2": 0.0,
+  "n_cells": 1762,
+  "periodicidad_detectada": false,
+  "n_cruces_fase1": 0,
+  "amp_cL_final": 4.944507292261855e-05,
+  "rho": 1.0,
+  "mu": 0.001,
+  "umax": 1.5,
+  "umean": 0.9999999999750001,
+  "Re": 99.99999999750001
+}

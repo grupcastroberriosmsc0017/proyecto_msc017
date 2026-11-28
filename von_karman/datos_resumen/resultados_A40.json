@@ -1,0 +1,22 @@
+{
+  "modo": "medio",
+  "caso": "A40",
+  "revision": "B-20261119",
+  "ramp": false,
+  "ramp_T_up": null,
+  "ramp_T_dn": null,
+  "h_cil": 0.012,
+  "h_max": 0.04,
+  "dt": 0.006,
+  "T1": 40.0,
+  "T2": 12.0,
+  "n_cells": 1762,
+  "periodicidad_detectada": false,
+  "n_cruces_fase1": 0,
+  "amp_cL_final": 0.008737044445407407,
+  "rho": 1.0,
+  "mu": 0.001,
+  "umax": 0.6,
+  "umean": 0.39999999998999997,
+  "Re": 39.999999999
+}

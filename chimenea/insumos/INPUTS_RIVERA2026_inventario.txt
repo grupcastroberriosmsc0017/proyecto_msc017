@@ -1,0 +1,54 @@
+Inventario completo de inputs — colector solar (Rivera 2026) con su procedencia
+A) Geometría y operación
+Input
+Valor
+De dónde viene
+Configuración	3 capas planas, L=1 m: vidrio, canal de aire 0.3 m, placa absorbedora Al 0.03 m con PCM RT42 macroencapsulado; 2D en el midplane	§2.1, replica el setup experimental de Huang et al. 2024 (no del autor)
+Espesor vidrio H_g	0.006 m	§2.2 ec. (4), Huang
+Inclinación θ	45° (estudio evalúa 30/45/60)	§2.1 — elección del paper entre el rango ensayado
+Irradiación Ġ_S	600 W/m² (experimental: 100–600, lámparas halógenas)	§2.1 — elección del paper
+T_amb	22 °C	§2.1/§2.3, condición del laboratorio
+Nuestra malla	bbox 0.9991×0.3298 m; bandas 0.006/0.030/0.100/0.164/0.030	medido del chimenea.mesh de Diego — ⚠ la suma 0.330 ≠ 0.336 del paper y el canal 0.164 ≠ 0.3; mapeo banda↔material abierto
+B) Propiedades de materiales
+Material
+Valores
+De dónde vienen
+PCM RT42 (Tabla 1)	T_sol/T_liq = 37/43 °C · H_pc = 165 kJ/kg · ρ_sol/ρ_liq = 880/760 kg/m³ · λ = 0.20 W/m°C · μ = 0.0235 Pa·s · β = 5×10⁻⁴ K⁻¹ · c_p(T) = polinomio 4° a trozos (T1=32.5, T2=39 °C, coeficientes A–E en tabla)	ficha del proveedor (data sheet); el polinomio c_p es fit del paper a las curvas entalpía–T del proveedor
+Zona mushy	C_M = 10⁵, ε = 10⁻⁴ (fuente Darcy ((1−f)²/(f³+ε))u)	§2.2 ec. (2) — parámetros numéricos del modelo (estándar Carpenó-type, elección del paper)
+Vidrio óptico	S_g = 20 m⁻¹ (extinción), τ_g = 0.78 (transmitancia SW), ε_g = 0.85, ε_absorb = 0.95	§2.2 ec. (4)–(6) — valores citados del modelo físico (provienen de Huang/literatura de coletores)
+Aire, vidrio ρλc, aluminio	⚠ NO aparecen en el texto del paper (§2.2 declara "constantes para el aire" sin tabla de valores)	HUNCA/AGUJERO — pedir a Diego (los tiene en su input del FVM) o fijar valores estándar y declararlos como supuesto nuestro (p.ej. aire 22°C: ρ≈1.204, cp≈1007, λ≈0.0257 → ν≈1.5×10⁻⁵, α≈2.1×10⁻⁵ m²/s, β≈3.4×10⁻³)
+C) Condiciones iniciales y de borde (§2.3 / Tabla 2)
+Input
+Valor/forma
+De dónde viene
+CI	T=22 °C todo el dominio; u=0; PCM 100% sólido	§2.3 — supuesto de equilibrio inicial, coincide con inicio del ensayo
+Outlet	P=P₀ (1 atm) estática; ∂ₙT=0; velocidad abierta×factor continuidad	Tabla 2 — práctica de dominios abiertos (cita Xamán et al. 2019)
+Inlet	P=P₀−½ρU_out² (total); ∂ₙu=0; T_in = T_room	Tabla 2; U_out se corrige por continuidad en cada paso (autorregulado por convección natural — no hay velocidad prescrita: así entra NS)
+T_room(t)	ODE de balance global: I_r ∂_t T_room = Ġ_S − C₁(T_room−T_amb), I_r=188.5 kJ/m²K, C₁=55 W/m²K	ec. (7) — constantes de FIT del paper a la medición experimental de T en la entrada del canal
+Vidrio exterior	Robin λ∇T·n = h_ext(T_room−T_g), h_ext de Nu=0.56 Ra_L,θ^{1/4} (Ra con cos θ)	ec. (8) — correlación estándar convección natural placa inclinada laminar (Perovic et al. 2016)
+PCM exterior	adiabático (u_p=0, λ∇T·n=0)	§2.3 — panel de poliuretón del ensayo real
+Interfaces aire–vidrio / aire–PCM	no-slip + λ∇T·n = λ∇T·n + q̇_rad,net	Tabla 2 — balance energético de superficie; el q̇_rad es el método de radiación neta (ec. 5–6, factores de vista string method, iterado con tol 10⁻⁵)
+D) Inputs numéricos (§3.1 + Tabla 3)
+Input
+Valor
+De dónde viene
+Método	FVM, malla cartesiana estructurada anistrópica, staggered, SIMPLEC, fixed-point, BiCGStab, tol 10⁻⁶, WENO3 convectivo, difusivo central 2°	§3.1 — código in-house MAD (Galarce 2021; Mella et al. 2026)
+Tiempo	BDF2-opt (4 niveles; c_i = 0.52·BDF2+0.48·BDF3), Δt fijo excepto 30 min iniciales a Δt/2	ec. (12)–(13) — esquema del propio MAD que ya corrimos en VK
+Resolución	M3 (mín 3.8×10⁻⁴ m) y Δt4 (3×10⁻² s) elegidos por estudio RMS con refinamiento hiperbólico junto a pared	Tabla 3 — estudio del paper, no arbitrario
+Escala temporal	carga ~4–5 h + descarga hasta 22 °C (t>3 h los datos experimentales fluctúan — separación de capa límite turbulenta que el 2D laminar no reproduce)	§3.1.2/§4 — de los ensayos Huang
+E) Ensayos de laboratorio (lo que valida todo lo anterior)
+Huang et al. 2024: carga con Ġ_S constante 100–600 W/m² (halógenas), luego descarga monitoreada hasta T_amb; θ ∈ {30°,45°,60°}; el paper usa el caso 600/45° y midió temperatura en puntos fijos del canal y placa + entrada del canal (base del fit C₁, I_r), con conjuntos de 22/135/203 sensores para el estudio de DA. Veredicto de validación §3.1.2: reproduce tendencias, subestima magnitud cerca del outlet; la radiación pesa tanto como la convección en el vidrio a t<0.5 h (Nusselt comparados con λ_f ΔT_f/H).
+
+F) Números adimensionales que gobiernan (respuesta al pendiente)
+Ra_L,θ = gβ ΔT L³ cosθ/(να) — manda el canal (convección natural; el h_ext del paper ya lo usa explícitamente)
+Pr = ν/α ≈ 0.71 (aire)
+Nu_L (extracción de calor; objetivo de performance)
+St = c_p ΔT/H_pc y Fo = αt/L² — frente de fusión del PCM
+Gr/Re (o Ri) — el paper es convección natural pura: no hay Re impuesto, U es incógnita de las NS (esto es justo lo que quiere ver el profesor: las NS resueltas con outlet/inlet presionados, no con u prescrita)
+G) Estado de lectura del paper
+Cubiertos por completo: §2.1–2.3 (configuración, ecuaciones 1–6, CI/BCs 7–8, Tablas 1–2) y §3.1 (esquema FVM/SIMPLEC/WENO3/BDF2-opt, Tabla 3, validación vs Huang). Lo que NO necesitamos para el reporte (parte 2 de la tarea, enfoque "aplicar NS"): §2.4–2.9 — ROM/POD, data assimilation, Kalman (la contribución metodológica del paper; la mencionamos como contexto y nada más).
+
+H) Agujeros reales (no inventar sobre ellos)
+Valores numéricos de aire/vidrio/aluminio → pedir a Diego o declarar estándar (B, fila marcada ⚠).
+Mapeo bandas del .mesh ↔ materiales y por qué el canal es 0.164 y no 0.3 → Diego/profesor.
+Duración exacta de la carga del caso validado y posiciones de los sensores → figuras del paper (no en texto); si el informe necesita comparar con experimento, se leen de Fig. 3(b).

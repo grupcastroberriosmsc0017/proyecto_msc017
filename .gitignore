@@ -1,0 +1,19 @@
+# datos voluminosos (la campaña vive en PC-IA / respaldo G:, ver MANIFEST_DATOS.md)
+*.vtu
+*.vtumesh
+*.xdmf
+*.h5
+*.hdf5
+*.pvd
+*.msh
+*.mesh
+*.zip
+*.tgz
+# NOTE: los videos de entrega (videos/) SI suben, re-encodeados H.264 CRF26
+# artefactos de python/jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+# temporales de office
+~$*

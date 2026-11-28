@@ -1,0 +1,33 @@
+{
+  "modo": "smoke",
+  "caso": "VER-D5",
+  "revision": "B-20261119",
+  "ramp": false,
+  "ramp_T_up": null,
+  "ramp_T_dn": null,
+  "h_cil": 0.012,
+  "h_max": 0.04,
+  "dt": 0.005,
+  "T1": 10.0,
+  "T2": 0.0,
+  "n_cells": 1762,
+  "periodicidad_detectada": false,
+  "n_cruces_fase1": 0,
+  "amp_cL_final": 0.009296392553819472,
+  "rho": 1.0,
+  "mu": 0.001,
+  "umax": 0.3,
+  "umean": 0.19999999999499998,
+  "Re": 19.9999999995,
+  "dolfinx": "0.11.0",
+  "ufl": "2026.1.0",
+  "python": "3.12.13",
+  "petsc": [
+    3,
+    25,
+    5
+  ],
+  "referencia": "John 2016 Ap. D.5/D.8/D.26/D.27/D.18, Table D.2",
+  "convencion": "Re=U_mean*d/nu; c=2F/(rho*d*U_mean^2); fuerzas por volumen",
+  "malla": "gmsh Frontal-Delaunay h_cil=0.012 h_max=0.04"
+}

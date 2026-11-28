@@ -1,0 +1,50 @@
+{
+  "21_Reologia_Newtoniana_control": {
+    "window": [
+      8.0,
+      20.0
+    ],
+    "probe": [
+      0.55,
+      0.205
+    ],
+    "cycles": 34,
+    "St": 0.2982583383195249
+  },
+  "22_Reologia_Carreau_n06": {
+    "window": [
+      8.0,
+      20.0
+    ],
+    "probe": [
+      0.55,
+      0.205
+    ],
+    "cycles": 36,
+    "St": 0.3155237685546379
+  },
+  "23_Reologia_Cross_m04": {
+    "window": [
+      8.0,
+      20.0
+    ],
+    "probe": [
+      0.55,
+      0.205
+    ],
+    "cycles": 38,
+    "St": 0.3191504531395395
+  },
+  "03_CorridaAceptacion_mallaFina_ACE": {
+    "window": [
+      8.0,
+      12.0
+    ],
+    "probe": [
+      0.55,
+      0.205
+    ],
+    "cycles": 11,
+    "St": 0.29943836296926013
+  }
+}

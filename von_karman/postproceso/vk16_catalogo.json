@@ -1,0 +1,527 @@
+[
+ {
+  "titulo": "Verificación y referencia",
+  "casos": [
+   {
+    "tag": "VER-D5",
+    "caso": "Verificación estacionaria",
+    "minutos": "—",
+    "estado": "Serie estacionaria",
+    "archivos": [
+     "casos/24_Gate_D5_Re20/24_Gate_Verificacion_D5_Re20.ipynb",
+     "casos/24_Gate_D5_Re20/datos/resultados_VER-D5.json",
+     "casos/24_Gate_D5_Re20/datos/serie_smoke.csv",
+     "casos/24_Gate_D5_Re20/malla.vtu"
+    ]
+   },
+   {
+    "tag": "PIL",
+    "caso": "Piloto",
+    "minutos": "≈4",
+    "estado": "Piloto sin período",
+    "archivos": [
+     "casos/01_Piloto_PIL/01_CorridaPiloto_mallaGruesa_PIL.ipynb",
+     "casos/01_Piloto_PIL/datos/resultados_PIL.json",
+     "casos/01_Piloto_PIL/datos/serie_smoke.csv",
+     "casos/01_Piloto_PIL/malla.vtu"
+    ]
+   },
+   {
+    "tag": "BAS",
+    "caso": "Base",
+    "minutos": "6,6",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/02_Base_BAS/02_CorridaBase_mallaMedia_BAS.ipynb",
+     "casos/02_Base_BAS/datos/resultados_BAS.json",
+     "casos/02_Base_BAS/datos/serie_medio.csv",
+     "casos/02_Base_BAS/malla.vtu"
+    ]
+   },
+   {
+    "tag": "ACE",
+    "caso": "Aceptación · referencia triangular",
+    "minutos": "26,9",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/03_Aceptacion_ACE/03_CorridaAceptacion_mallaFina_ACE.ipynb",
+     "casos/03_Aceptacion_ACE/datos/resultados_ACE.json",
+     "casos/03_Aceptacion_ACE/datos/serie_largo.csv",
+     "casos/03_Aceptacion_ACE/malla.vtu"
+    ]
+   },
+   {
+    "tag": "EXT",
+    "caso": "Horizonte extendido",
+    "minutos": "44,2",
+    "estado": "Comprobación de horizonte",
+    "archivos": [
+     "casos/04_Extendida_EXT/04_CorridaExtendida_dobleTiempo_EXT.ipynb",
+     "casos/04_Extendida_EXT/datos/resultados_EXT.json",
+     "casos/04_Extendida_EXT/datos/serie_largo.csv",
+     "casos/04_Extendida_EXT/malla.vtu"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Convergencia",
+  "casos": [
+   {
+    "tag": "CNV-h1dt1",
+    "caso": "Nivel fino común = ACE",
+    "minutos": "26,9",
+    "estado": "Misma corrida ACE",
+    "archivos": [
+     "casos/03_Aceptacion_ACE/03_CorridaAceptacion_mallaFina_ACE.ipynb",
+     "casos/03_Aceptacion_ACE/datos/resultados_ACE.json",
+     "casos/03_Aceptacion_ACE/datos/serie_largo.csv",
+     "casos/03_Aceptacion_ACE/malla.vtu"
+    ]
+   },
+   {
+    "tag": "CNV-h3dt1",
+    "caso": "Espacio · gruesa",
+    "minutos": "9,4",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/05_Convergencia_h0150/05_Convergencia_h0150_CNVh3.ipynb",
+     "casos/05_Convergencia_h0150/datos/resultados_CNV-h3dt1.json",
+     "casos/05_Convergencia_h0150/datos/serie_medio.csv",
+     "casos/05_Convergencia_h0150/malla.vtu"
+    ]
+   },
+   {
+    "tag": "CNV-h2dt1",
+    "caso": "Espacio · media",
+    "minutos": "≈12",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/06_Convergencia_h0110/06_Convergencia_h0110_CNVh2.ipynb",
+     "casos/06_Convergencia_h0110/datos/resultados_CNV-h2dt1.json",
+     "casos/06_Convergencia_h0110/datos/serie_medio.csv",
+     "casos/06_Convergencia_h0110/malla.vtu"
+    ]
+   },
+   {
+    "tag": "CNV-h1dt2",
+    "caso": "Tiempo · 2 ms",
+    "minutos": "≈13",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/07_Convergencia_dt2e3/07_Convergencia_dt2e3_CNVdt2.ipynb",
+     "casos/07_Convergencia_dt2e3/datos/resultados_CNV-h1dt2.json",
+     "casos/07_Convergencia_dt2e3/datos/serie_medio.csv",
+     "casos/07_Convergencia_dt2e3/malla.vtu"
+    ]
+   },
+   {
+    "tag": "CNV-h1dt3",
+    "caso": "Tiempo · 4 ms",
+    "minutos": "≈9",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/08_Convergencia_dt4e3/08_Convergencia_dt4e3_CNVdt3.ipynb",
+     "casos/08_Convergencia_dt4e3/datos/resultados_CNV-h1dt3.json",
+     "casos/08_Convergencia_dt4e3/datos/serie_medio.csv",
+     "casos/08_Convergencia_dt4e3/malla.vtu"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Sensibilidad y escalado",
+  "casos": [
+   {
+    "tag": "SEN-U40",
+    "caso": "Velocidad · Re 40",
+    "minutos": "6,6",
+    "estado": "Sin período sostenido",
+    "archivos": [
+     "casos/09_Re40_umbralHopf/09_Sensibilidad_Re40_umbralHopf.ipynb",
+     "casos/09_Re40_umbralHopf/datos/resultados_A40.json",
+     "casos/09_Re40_umbralHopf/datos/serie_medio.csv",
+     "casos/09_Re40_umbralHopf/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SEN-U60",
+    "caso": "Velocidad",
+    "minutos": "27,2",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/10_Re60_velocidad/10_Sensibilidad_Re60_velocidad.ipynb",
+     "casos/10_Re60_velocidad/datos/resultados_SEN-A60.json",
+     "casos/10_Re60_velocidad/datos/serie_medio.csv",
+     "casos/10_Re60_velocidad/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SEN-U80",
+    "caso": "Velocidad",
+    "minutos": "17,2",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/11_Re80_velocidad/11_Sensibilidad_Re80_velocidad.ipynb",
+     "casos/11_Re80_velocidad/datos/resultados_SEN-A80.json",
+     "casos/11_Re80_velocidad/datos/serie_medio.csv",
+     "casos/11_Re80_velocidad/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SEN-U100",
+    "caso": "Velocidad · referencia a Re 100",
+    "minutos": "13,8",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/12_Re100_velocidad/12_Sensibilidad_Re100_velocidad.ipynb",
+     "casos/12_Re100_velocidad/datos/resultados_SEN-A100.json",
+     "casos/12_Re100_velocidad/datos/serie_medio.csv",
+     "casos/12_Re100_velocidad/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SEN-U120",
+    "caso": "Velocidad",
+    "minutos": "16,8",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/13_Re120_velocidad/13_Sensibilidad_Re120_velocidad.ipynb",
+     "casos/13_Re120_velocidad/datos/resultados_SEN-A120.json",
+     "casos/13_Re120_velocidad/datos/serie_medio.csv",
+     "casos/13_Re120_velocidad/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SEN-U150",
+    "caso": "Velocidad",
+    "minutos": "21,4",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/14_Re150_velocidad/14_Sensibilidad_Re150_velocidad.ipynb",
+     "casos/14_Re150_velocidad/datos/resultados_SEN-A150.json",
+     "casos/14_Re150_velocidad/datos/serie_medio.csv",
+     "casos/14_Re150_velocidad/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SEN-MU60",
+    "caso": "Viscosidad",
+    "minutos": "19,4",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/15_Re60_viscosidad/15_Sensibilidad_Re60_viscosidad.ipynb",
+     "casos/15_Re60_viscosidad/datos/resultados_SEN-B60.json",
+     "casos/15_Re60_viscosidad/datos/serie_medio.csv",
+     "casos/15_Re60_viscosidad/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SEN-MU150",
+    "caso": "Viscosidad",
+    "minutos": "13,9",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/16_Re150_viscosidad/16_Sensibilidad_Re150_viscosidad.ipynb",
+     "casos/16_Re150_viscosidad/datos/resultados_SEN-B150.json",
+     "casos/16_Re150_viscosidad/datos/serie_medio.csv",
+     "casos/16_Re150_viscosidad/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SEN-RHO60",
+    "caso": "Densidad",
+    "minutos": "18,8",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/17_Re60_densidad/17_Sensibilidad_Re60_densidad.ipynb",
+     "casos/17_Re60_densidad/datos/resultados_SEN-C60.json",
+     "casos/17_Re60_densidad/datos/serie_medio.csv",
+     "casos/17_Re60_densidad/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SEN-RHO150",
+    "caso": "Densidad",
+    "minutos": "14,9",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/18_Re150_densidad/18_Sensibilidad_Re150_densidad.ipynb",
+     "casos/18_Re150_densidad/datos/resultados_SEN-C150.json",
+     "casos/18_Re150_densidad/datos/serie_medio.csv",
+     "casos/18_Re150_densidad/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SEN-COM100",
+    "caso": "Escalado U y μ",
+    "minutos": "13,5",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/19_Colapso_Re100/19_Colapso_Ux5mux5_Re100.ipynb",
+     "casos/19_Colapso_Re100/datos/resultados_SEN-D100.json",
+     "casos/19_Colapso_Re100/datos/serie_medio.csv",
+     "casos/19_Colapso_Re100/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SEN-AUD150",
+    "caso": "Auditoría fina",
+    "minutos": "39,0",
+    "estado": "Calculado",
+    "archivos": [
+     "casos/20_Auditoria_Re150/20_Auditoria_mallaFina_Re150.ipynb",
+     "casos/20_Auditoria_Re150/datos/resultados_SEN-AUD150.json",
+     "casos/20_Auditoria_Re150/datos/serie_medio.csv",
+     "casos/20_Auditoria_Re150/malla.vtu"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Reologías",
+  "casos": [
+   {
+    "tag": "REO-newt",
+    "caso": "Control newtoniano",
+    "minutos": "≈7",
+    "estado": "Control archivado",
+    "archivos": [
+     "casos/21_Reologia_Newton/21_Reologia_Newtoniana_control.ipynb",
+     "casos/21_Reologia_Newton/datos/resultados_REO-newt.json",
+     "casos/21_Reologia_Newton/datos/serie_medio.csv",
+     "casos/21_Reologia_Newton/malla.vtu"
+    ]
+   },
+   {
+    "tag": "REO-carreau",
+    "caso": "Carreau",
+    "minutos": "≈7",
+    "estado": "Verificar fuerza",
+    "archivos": [
+     "casos/22_Reologia_Carreau/22_Reologia_Carreau_n06.ipynb",
+     "casos/22_Reologia_Carreau/datos/resultados_REO-carreau.json",
+     "casos/22_Reologia_Carreau/datos/serie_medio.csv",
+     "casos/22_Reologia_Carreau/malla.vtu"
+    ]
+   },
+   {
+    "tag": "REO-cross",
+    "caso": "Cross",
+    "minutos": "≈7",
+    "estado": "Verificar fuerza",
+    "archivos": [
+     "casos/23_Reologia_Cross/23_Reologia_Cross_m04.ipynb",
+     "casos/23_Reologia_Cross/datos/resultados_REO-cross.json",
+     "casos/23_Reologia_Cross/datos/serie_medio.csv",
+     "casos/23_Reologia_Cross/malla.vtu"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Rampa, cuadriláteros y simetría",
+  "casos": [
+   {
+    "tag": "D9-RAMP",
+    "caso": "Rampa de entrada",
+    "minutos": "≈30",
+    "estado": "Rampa; Re máximo 100",
+    "archivos": [
+     "casos/25_Rampa_D9/16_ejecutado_D9-RAMP.ipynb",
+     "casos/25_Rampa_D9/datos/resultados_D9-RAMP.json",
+     "casos/25_Rampa_D9/datos/serie_medio.csv",
+     "casos/25_Rampa_D9/malla.vtu"
+    ]
+   },
+   {
+    "tag": "QUAD",
+    "caso": "Malla cuadrangular",
+    "minutos": "37,7",
+    "estado": "St dentro de banda",
+    "archivos": [
+     "casos/27_Quad_ACE/16_ejecutado_QUADv3-ACE.ipynb",
+     "casos/27_Quad_ACE/datos/resultados_QUADv3-ACE.json",
+     "casos/27_Quad_ACE/datos/serie_largo.csv",
+     "casos/27_Quad_ACE/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SYM-FULL",
+    "caso": "Centrado · dominio completo",
+    "minutos": "11,6",
+    "estado": "Fuerza total",
+    "archivos": [
+     "casos/28_Simetria_FULL/20_ejecutado_SYM-FULL.ipynb",
+     "casos/28_Simetria_FULL/datos/resultados_SYM-FULL.json",
+     "casos/28_Simetria_FULL/datos/serie_medio.csv",
+     "casos/28_Simetria_FULL/malla.vtu"
+    ]
+   },
+   {
+    "tag": "SYM-HALF",
+    "caso": "Centrado · medio dominio",
+    "minutos": "8,2",
+    "estado": "Fuerza del medio dominio",
+    "archivos": [
+     "casos/29_Simetria_HALF/20_ejecutado_SYM-HALF.ipynb",
+     "casos/29_Simetria_HALF/datos/resultados_SYM-HALF.json",
+     "casos/29_Simetria_HALF/datos/serie_medio.csv",
+     "casos/29_Simetria_HALF/malla.vtu"
+    ]
+   },
+   {
+    "tag": "QUAD74EC",
+    "caso": "Malla propia excéntrica · 7.400 QUAD",
+    "minutos": "≈396",
+    "estado": "Preliminar — régimen aún ascendente a t̄=300 (validación de ciclo en stand-by)",
+    "archivos": [
+     "casos/36_Quad74EC_MallaPropia/36_Corrida_MallaPropia_Quad74EC.ipynb",
+     "casos/36_Quad74EC_MallaPropia/datos/resultados_QUAD74EC.json",
+     "casos/36_Quad74EC_MallaPropia/datos/serie_largo.csv",
+     "casos/36_Quad74EC_MallaPropia/malla_quad74ecc.msh"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Adaptatividad",
+  "casos": [
+   {
+    "tag": "ADAPT",
+    "estado": "Sin desprendimiento sostenido",
+    "archivos": [
+     "casos/26_Adaptativo_ADAPT/19_ejecutado_ADAPT.ipynb",
+     "casos/26_Adaptativo_ADAPT/datos/resultado_adapt.json",
+     "casos/26_Adaptativo_ADAPT/datos/serie_adapt.csv",
+     "casos/26_Adaptativo_ADAPT/malla_inicial.vtu"
+    ]
+   },
+   {
+    "tag": "ADAPT-R",
+    "estado": "Período medido; fuera de banda",
+    "archivos": [
+     "casos/26_Adaptativo_ADAPT-R/19_ejecutado_ADAPT-R.ipynb",
+     "casos/26_Adaptativo_ADAPT-R/datos/resultado_adapt.json",
+     "casos/26_Adaptativo_ADAPT-R/datos/serie_adapt.csv",
+     "casos/26_Adaptativo_ADAPT-R/malla_inicial.vtu"
+    ]
+   },
+   {
+    "tag": "ADAPT-R2",
+    "estado": "Período medido; fuera de banda",
+    "archivos": [
+     "casos/26_Adaptativo_ADAPT-R2/19_ejecutado_ADAPT-R2.ipynb",
+     "casos/26_Adaptativo_ADAPT-R2/datos/resultado_adapt.json",
+     "casos/26_Adaptativo_ADAPT-R2/datos/serie_adapt.csv",
+     "casos/26_Adaptativo_ADAPT-R2/malla_inicial.vtu"
+    ]
+   },
+   {
+    "tag": "ADAPT-R3",
+    "estado": "Período medido; fuera de banda",
+    "archivos": [
+     "casos/26_Adaptativo_ADAPT-R3/19_ejecutado_ADAPT-R3.ipynb",
+     "casos/26_Adaptativo_ADAPT-R3/datos/resultado_adapt.json",
+     "casos/26_Adaptativo_ADAPT-R3/datos/serie_adapt.csv",
+     "casos/26_Adaptativo_ADAPT-R3/malla_inicial.vtu"
+    ]
+   },
+   {
+    "tag": "ADAPT-R4",
+    "estado": "Período medido; fuera de banda",
+    "archivos": [
+     "casos/26_Adaptativo_ADAPT-R4/19_ejecutado_ADAPT-R4.ipynb",
+     "casos/26_Adaptativo_ADAPT-R4/datos/resultado_adapt.json",
+     "casos/26_Adaptativo_ADAPT-R4/datos/serie_adapt.csv",
+     "casos/26_Adaptativo_ADAPT-R4/malla_inicial.vtu",
+     "casos/26_Adaptativo_ADAPT-R4/malla_final.vtu"
+    ]
+   },
+   {
+    "tag": "ADAPT-R5",
+    "estado": "Divergencia documentada",
+    "archivos": [
+     "casos/26_Adaptativo_ADAPT-R5/19_NOEJECUTADO_ADAPT-R5.ipynb",
+     "casos/26_Adaptativo_ADAPT-R5/datos/nb_ADAPT-R5.log"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Auditoría de fuerzas y discretización (Rev D)",
+  "casos": [
+   {
+    "tag": "FA-newt",
+    "caso": "Funcional viscoso doble (control Newton)",
+    "minutos": "≈28",
+    "estado": "Determinismo ≤5e-14 vs caso 21; Δfuncional 0,37 % en c_D",
+    "archivos": [
+     "casos/30_Auditoria_FUncionales/30_Auditoria_FUncionales.ipynb",
+     "casos/30_Auditoria_FUncionales/datos/resultados_FA-newt.json",
+     "casos/30_Auditoria_FUncionales/datos/serie_FA_newton.csv",
+     "casos/21_Reologia_Newton/malla.vtu"
+    ]
+   },
+   {
+    "tag": "FA-carreau",
+    "caso": "Funcional doble Carreau",
+    "minutos": "≈29",
+    "estado": "Δfuncional 0,26 % en c_D,max",
+    "archivos": [
+     "casos/30_Auditoria_FUncionales/30_Auditoria_FUncionales.ipynb",
+     "casos/30_Auditoria_FUncionales/datos/resultados_FA-carreau.json",
+     "casos/30_Auditoria_FUncionales/datos/serie_FA_carreau.csv",
+     "casos/22_Reologia_Carreau/malla.vtu"
+    ]
+   },
+   {
+    "tag": "FA-cross",
+    "caso": "Funcional doble Cross",
+    "minutos": "≈30",
+    "estado": "Δfuncional 0,23 % en c_D,max",
+    "archivos": [
+     "casos/30_Auditoria_FUncionales/30_Auditoria_FUncionales.ipynb",
+     "casos/30_Auditoria_FUncionales/datos/resultados_FA-cross.json",
+     "casos/30_Auditoria_FUncionales/datos/serie_FA_cross.csv",
+     "casos/23_Reologia_Cross/malla.vtu"
+    ]
+   },
+   {
+    "tag": "ACE-dt2",
+    "caso": "dt=5e-4 (malla fija 0,0075)",
+    "minutos": "≈54",
+    "estado": "c_D,max +0,55 % vs dt=1e-3",
+    "archivos": [
+     "casos/30_Auditoria_FUncionales/30_Auditoria_FUncionales.ipynb",
+     "casos/30_Auditoria_FUncionales/datos/resultados_ACE-DT5.json",
+     "casos/30_Auditoria_FUncionales/datos/serie_ACE_dt5e-4.csv",
+     "casos/03_Aceptacion_ACE/malla.vtu"
+    ]
+   },
+   {
+    "tag": "ACE-dt3",
+    "caso": "dt=2,5e-4 (malla fija)",
+    "minutos": "≈90",
+    "estado": "p≈0,95; Richardson c_D,max=3,224 dentro",
+    "archivos": [
+     "casos/30_Auditoria_FUncionales/30_Auditoria_FUncionales.ipynb",
+     "casos/30_Auditoria_FUncionales/datos/resultados_ACE-DT25.json",
+     "casos/30_Auditoria_FUncionales/datos/serie_ACE_dt2.5e-4.csv",
+     "casos/03_Aceptacion_ACE/malla.vtu"
+    ]
+   },
+   {
+    "tag": "ACE-h0055",
+    "caso": "h=0,0055 a dt=5e-4 fijo",
+    "minutos": "≈60",
+    "estado": "ver audit_resultados.json (malla de esta corrida no exportada: —)",
+    "archivos": [
+     "casos/30_Auditoria_FUncionales/30_Auditoria_FUncionales.ipynb",
+     "casos/30_Auditoria_FUncionales/datos/resultados_ACE-SP55.json",
+     "casos/30_Auditoria_FUncionales/datos/serie_ACE_h0055.csv"
+    ]
+   }
+  ]
+ }
+]
