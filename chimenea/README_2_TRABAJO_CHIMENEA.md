@@ -1,4 +1,8 @@
-# Trabajo 2 — Chimenea solar con PCM (FEM) · MSC017
+# Trabajo 2 — Chimenea solar (FEM) · MSC017
+
+**Trabajo de dos personas, revisado en conjunto:**
+- Elvis Berríos: placa de aluminio, sin PCM. Dos casos: T de entrada constante, y T de entrada según el paper.
+- Carlos Castro: placa con PCM RT42, T de entrada según el paper (notebook `chimenea_solar FEM.ipynb`).
 
 **Estado:** carpeta creada 2026-11-20 10:2x. Origen: `C:\Users\Elv3s\Downloads\chimenea_solar FEM.ipynb` (2,44 MB, 26 celdas: 13 markdown + 13 código, **ejecutado y con salidas**, 7 figuras embebidas + 1 mp4 referenciado). Copia íntegra e inalterada en `originales/`.
 
