@@ -1,4 +1,4 @@
-# Cavidad cuadrada (Problema 1 — a cargo del compañero)
+# Cavidad cuadrada (Problema 1)
 
 Estudio lid-driven cavity, Re hasta 3000, FEniCSx. El informe consolidado
 incluye esta parte (secciones 1.1 del Trabajo MSC017).
