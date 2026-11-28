@@ -1,0 +1,25 @@
+tag,archivo_cuaderno,estado,verificacion
+PIL,01_CorridaPiloto_mallaGruesa_PIL,LISTO,OK rev=B-20261119 | sin St (estacionario/transitorio) | salidas 9/12
+BAS,02_CorridaBase_mallaMedia_BAS,LISTO,"OK rev=B-20261119 | St=0.29654, cDmax=3.134 | salidas 9/12"
+ACE,03_CorridaAceptacion_mallaFina_ACE,LISTO,"OK rev=B-20261119 | St=0.29944, cDmax=3.188 | salidas 9/12"
+EXT,04_CorridaExtendida_dobleTiempo_EXT,LISTO,"OK rev=B-20261119 | St=0.29944, cDmax=3.188 | salidas 9/12"
+CNV-h3dt1,05_Convergencia_h0150_CNVh3,LISTO,"OK rev=B-20261119 | St=0.29500, cDmax=3.065 | salidas 9/12"
+CNV-h2dt1,06_Convergencia_h0110_CNVh2,LISTO,"OK rev=B-20261119 | St=0.29759, cDmax=3.166 | salidas 9/12"
+CNV-h1dt2,07_Convergencia_dt2e3_CNVdt2,LISTO,"OK rev=B-20261119 | St=0.29798, cDmax=3.155 | salidas 9/12"
+CNV-h1dt3,08_Convergencia_dt4e3_CNVdt3,LISTO,"OK rev=B-20261119 | St=0.29557, cDmax=3.100 | salidas 9/12"
+A40,09_Sensibilidad_Re40_umbralHopf,LISTO,OK rev=B-20261119 | sin St (estacionario/transitorio) | salidas 9/12
+SEN-A60,10_Sensibilidad_Re60_velocidad,LISTO,"OK rev=B-20261119 | St=0.27614, cDmax=3.486 | salidas 9/12"
+SEN-A80,11_Sensibilidad_Re80_velocidad,LISTO,"OK rev=B-20261119 | St=0.28915, cDmax=3.268 | salidas 9/12"
+SEN-A100,12_Sensibilidad_Re100_velocidad,LISTO,"OK rev=B-20261119 | St=0.29741, cDmax=3.147 | salidas 9/12"
+SEN-A120,13_Sensibilidad_Re120_velocidad,LISTO,"OK rev=B-20261119 | St=0.30163, cDmax=3.056 | salidas 9/12"
+SEN-A150,14_Sensibilidad_Re150_velocidad,LISTO,"OK rev=B-20261119 | St=0.30639, cDmax=3.006 | salidas 9/12"
+SEN-B60,15_Sensibilidad_Re60_viscosidad,LISTO,"OK rev=B-20261119 | St=0.27587, cDmax=3.483 | salidas 9/12"
+SEN-B150,16_Sensibilidad_Re150_viscosidad,LISTO,"OK rev=B-20261119 | St=0.30639, cDmax=3.006 | salidas 9/12"
+SEN-C60,17_Sensibilidad_Re60_densidad,LISTO,"OK rev=B-20261119 | St=0.27587, cDmax=3.483 | salidas 9/12"
+SEN-C150,18_Sensibilidad_Re150_densidad,LISTO,"OK rev=B-20261119 | St=0.30639, cDmax=3.006 | salidas 9/12"
+SEN-D100,19_Colapso_Ux5mux5_Re100,LISTO,"OK rev=B-20261119 | St=0.29654, cDmax=3.134 | salidas 9/12"
+SEN-AUD150,20_Auditoria_mallaFina_Re150,LISTO,"OK rev=B-20261119 | St=0.30787, cDmax=3.121 | salidas 9/12"
+REO-newt,21_Reologia_Newtoniana_control,LISTO,"OK rev=17-B | St=0.29826, cDmax=3.162 | salidas 10/12"
+REO-carreau,22_Reologia_Carreau_n06,LISTO,"OK rev=17-B | St=0.31552, cDmax=2.724 | salidas 10/12"
+REO-cross,23_Reologia_Cross_m04,LISTO,"OK rev=17-B | St=0.31915, cDmax=2.728 | salidas 10/12"
+VER-D5,24_Gate_Verificacion_D5_Re20,LISTO,OK rev=B-20261119 | sin St (estacionario/transitorio) | salidas 9/12
